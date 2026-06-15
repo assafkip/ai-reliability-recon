@@ -1,0 +1,18 @@
+# AI Reliability Recon
+
+> A free Claude Code tool that maps where a bolted-on AI feature breaks before customers or acquirers do. It produces a feature-specific fragility map, a reliability score across six dimensions (determinism, prompt architecture, evaluation, output validation, grounding, observability), the gaps ranked by what they cost, and a 30-day plan. Built by Assaf Kipnis, who spent 12 years breaking systems in threat intelligence at LinkedIn, Google, Meta, and ElevenLabs.
+
+## What it is
+- [README](README.md): what the tool does, how to run it, who built it.
+- [PASTE-THIS](PASTE-THIS.md): the prompt you paste into Claude Code to run it with no install.
+- [Example assessment](example-brief.md): two filled-in reports showing the output on two different AI features.
+- [The skill](skills/ai-reliability-recon/SKILL.md): the full assessment method, step by step.
+
+## Who it is for
+Founders and teams who shipped an AI feature onto a product that already works, and need it reliable and defensible. The product has a non-AI core plus a bolted-on AI feature. It is not for AI-native companies whose product is the AI.
+
+## What it checks
+The six reliability dimensions: determinism (same input, same output), prompt architecture (one monolith or scoped parts), evaluation (a test set that catches regressions), output validation (a gate before bad output reaches a customer), grounding (answers tied to real data, with an "I do not know" path), and observability (logs that answer "why did it do that").
+
+## The consulting
+Assaf builds and owns the reliability layer as a fractional AI reliability lead: structured prompts instead of one monolith, validation that blocks bad output before a customer sees it, evals that tell you a change made it better instead of just different, logging that answers "why did it do that." This repo is the free, lighter version of that work. Contact: assaf@askconsulting.io

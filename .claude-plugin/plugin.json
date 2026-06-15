@@ -1,0 +1,11 @@
+{
+  "name": "ai-reliability-recon",
+  "version": "1.0.0",
+  "description": "Reliability assessment for bolted-on AI features. Maps where the feature breaks scoped to how it is actually built, scores reliability across six dimensions, ranks the gaps by what they cost, gives a 30-day plan, and a diligence lens. Refuses to invent failure modes that do not apply.",
+  "author": {
+    "name": "Assaf Kipnis",
+    "email": "assaf@askconsulting.io"
+  },
+  "license": "MIT",
+  "keywords": ["ai-reliability", "llm-evaluation", "prompt-engineering", "ai-quality", "determinism", "founder-tools"]
+}
